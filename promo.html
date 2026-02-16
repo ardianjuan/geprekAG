@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Promo – Ayam Geprek Juara</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <!-- KIRI: LOGO -->
+  <div class="nav-left">
+    <a href="index.html" class="logo-link" onclick="scrollTopHome(event)">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpF5bjy3afIXKn30padXALDDqt3MbM8Ty3NA&s" alt="Ayam Geprek Juara" class="logo-anim">
+    </a>
+  </div>
+
+  <!-- TENGAH: MENU -->
+  <div class="nav-center">
+    <ul class="nav-menu">
+      <li><a href="index.html">HOME</a></li>
+      <li><a href="menu.html">MENU</a></li>
+      <li><a href="promo.html">PROMO</a></li>
+      <li><a href="outlet.html">OUTLET</a></li>
+      <li><a href="kontak.html">KONTAK</a></li>
+    </ul>
+  </div>
+
+  <!-- KANAN: KOSONG (BIAR CENTER BENERAN) -->
+  <div class="nav-right"></div>
+</div>
+
+<!-- HEADER -->
+<div class="hero" style="height:45vh;">
+  <div>
+    <h1>PROMO <span>SPECIAL</span></h1>
+    <p>Jangan sampai kelewatan 🔥</p>
+  </div>
+</div>
+
+<!-- PROMO SECTION -->
+<div class="section">
+  <h2>Promo Terbaru</h2>
+
+  <div class="grid">
+
+    <!-- PROMO 1 -->
+    <div class="card">
+      <img src="https://ayamgeprekjuara.com/wp-content/uploads/2025/10/AGJ-Brosur-promo-akhir-tahun.jpg">
+      <h3>MAKAN SEPUASNYA</h3>
+      <p>Datang & makan sepuasnya</p>
+      <b>Hanya Rp25.000</b>
+      <br><br>
+
+      <a class="link-wa"
+         href="https://wa.me/6283136971932?text=Halo%20saya%20mau%20promo%20Makan%20Sepuasnya"
+         target="_blank">
+        <button>Order Sekarang</button>
+      </a>
+    </div>
+
+    <!-- PROMO 2 -->
+    <div class="card">
+      <img src="https://ayamgeprekjuara.com/wp-content/uploads/2024/10/SEPTEMBER.jpeg">
+      <h3>SEPTEMBER DEAL</h3>
+      <p>Diskon spesial bulan ini</p>
+      <b>Potongan hingga 30%</b>
+      <br><br>
+
+      <a class="link-wa"
+         href="https://wa.me/6283136971932?text=Halo%20saya%20mau%20promo%20September%20Deal"
+         target="_blank">
+        <button>Order Sekarang</button>
+      </a>
+    </div>
+
+    <!-- PROMO 3 -->
+    <div class="card">
+      <img src="https://ayamgeprekjuara.com/wp-content/uploads/2024/10/JULI.jpg">
+      <h3>PROMO AKHIR BULAN UNTUK PELAJAR</h3>
+      <p>Tunjukkan kartu pelajar</p>
+      <b>Diskon 10%</b>
+      <br><br>
+
+      <a class="link-wa"
+         href="https://wa.me/6283136971932?text=Halo%20saya%20mau%20promo%20Pelajar"
+         target="_blank">
+        <button>Order Sekarang</button>
+      </a>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- BANNER PROMO -->
+<div class="section" style="background:#fff3a3;">
+  <h2>Promo Spesial Hari Ini</h2>
+  <div class="card">
+    <h3>Gratis Es Teh 🍹</h3>
+    <p>Setiap pembelian menu combo</p>
+    <b>Berlaku hari ini saja!</b>
+  </div>
+</div>
+
+<footer>
+  © 2026 Ayam Geprek Juara
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<div class="wa-container">
+  <div class="wa-text">Chat Disini</div>
+
+  <a href="https://wa.me/6283136971932?text=Halo%20Admin%20Ayam%20Geprek%20Juara"
+     target="_blank"
+     class="wa-float">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+</div>
+
+<script>
+function scrollTopHome(e){
+  e.preventDefault();
+  window.location.href = "index.html#top";
+  setTimeout(() => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }, 100);
+}
+</script>
+
+</body>
+</html>
